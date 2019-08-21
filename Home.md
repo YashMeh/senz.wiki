@@ -18,7 +18,7 @@ SHARE #pubkey <device-public-key> @senz #time <timestamp> ^<device-name> <signat
 - Send and receive data using the query.
 
 ```
-DATA <data-string> @dev2 #time <timestamp> ^<device-name> <signature>
+DATA <data-string> @dev2 #time <timestamp> ^<sender-device-name> <signature>
 ```
 
 - Logout the device from the server.
@@ -36,3 +36,7 @@ UNSHARE #pubkey <device-public-key> @senz #time <timestamp> ^<device-name> <sign
 <img height=250 width=200 src="https://res.cloudinary.com/datbvtyz6/image/upload/v1566387136/profile_xgtjzn.png" />
 
 <img height=250 width=200 src="https://res.cloudinary.com/datbvtyz6/image/upload/v1566387136/devices_jdjbsy.png" />
+
+## Stuck ?
+In case you are stuck feel free to contact us for solving your queries. <br>
+Our gitter channel  [Channel](https://gitter.im/scorelab/senz)
